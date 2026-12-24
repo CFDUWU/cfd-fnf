@@ -1,0 +1,19 @@
+<!DOCTYPE codename-engine-character>
+<character x="-119.00" y="350.00" sprite="cfd_impostor_green" flipX="false" isPlayer="true" icon="cfd_impostor_green" color="#31B0D1">
+	<anim name="idle" anim="cfd_impostor_green_idle" x="0" y="0" fps="20" loop="true"/>
+	<anim name="singLEFT" anim="cfd_impostor_green_singRIGHT" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="cfd_impostor_green_singLEFT" x="-26.86" y="-14.76" fps="22" loop="false"/>
+	<anim name="singUP" anim="cfd_impostor_green_singUP" x="1.79" y="-38.85" fps="13" loop="false"/>
+	<anim name="singDOWN" anim="cfd_impostor_green_singDOWN" x="-2.61" y="43.29" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="cfd_impostor_green_singRIGHT" x="-2.61" y="4.36" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="cfd_impostor_green_singLEFT" x="-30.34" y="-15.63" fps="22" loop="false"/>
+	<anim name="singUPmiss" anim="cfd_impostor_green_singUP" x="-13.03" y="-39.82" fps="13" loop="false"/>
+	<anim name="singDOWNmiss" anim="cfd_impostor_green_singDOWN" x="-3.47" y="42.47" fps="24" loop="false"/>
+	<anim name="hey" anim="cfd_impostor_green_idle" x="0" y="0" fps="20" loop="false"/>
+	<anim name="scared" anim="cfd_impostor_green_idle" x="0" y="0" fps="20" loop="true"/>
+	<anim name="hurt" anim="cfd_impostor_green_idle" x="0" y="0" fps="20" loop="false"/>
+	<anim name="hit" anim="cfd_impostor_green_idle" x="0" y="0" fps="20" loop="false"/>
+	<anim name="firstDeath" anim="cfd_impostor_green_singDOWN" x="0" y="0" fps="24" loop="false"/>
+	<anim name="deathLoop" anim="cfd_impostor_green_singDOWN" x="0" y="0" fps="24" loop="true"/>
+	<anim name="deathConfirm" anim="cfd_impostor_green_singDOWN" x="0" y="0" fps="24" loop="false"/>
+</character>

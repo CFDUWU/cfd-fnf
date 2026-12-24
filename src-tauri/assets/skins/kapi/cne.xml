@@ -1,0 +1,19 @@
+<!DOCTYPE codename-engine-character>
+<character x="1.00" y="342.00" sprite="cfd_kapi" flipX="false" isPlayer="true" icon="cfd_kapi" color="#76719E">
+	<anim name="idle" anim="cfd_kapi_idle" x="0" y="0" fps="18" loop="true"/>
+	<anim name="singLEFT" anim="cfd_kapi_singRIGHT" x="0" y="0" fps="22" loop="false"/>
+	<anim name="singRIGHT" anim="cfd_kapi_singLEFT" x="0" y="0" fps="22" loop="false"/>
+	<anim name="singUP" anim="cfd_kapi_singUP" x="0" y="0" fps="22" loop="false"/>
+	<anim name="singDOWN" anim="cfd_kapi_singDOWN" x="0" y="0" fps="22" loop="false"/>
+	<anim name="singLEFTmiss" anim="cfd_kapi_singRIGHT" x="0" y="0" fps="22" loop="false"/>
+	<anim name="singRIGHTmiss" anim="cfd_kapi_singLEFT" x="0" y="0" fps="22" loop="false"/>
+	<anim name="singUPmiss" anim="cfd_kapi_singUP" x="0" y="0" fps="22" loop="false"/>
+	<anim name="singDOWNmiss" anim="cfd_kapi_singDOWN" x="0" y="0" fps="22" loop="false"/>
+	<anim name="hey" anim="cfd_kapi_idle" x="0" y="0" fps="18" loop="false"/>
+	<anim name="scared" anim="cfd_kapi_idle" x="0" y="0" fps="18" loop="true"/>
+	<anim name="hurt" anim="cfd_kapi_idle" x="0" y="0" fps="18" loop="false"/>
+	<anim name="hit" anim="cfd_kapi_idle" x="0" y="0" fps="18" loop="false"/>
+	<anim name="firstDeath" anim="cfd_kapi_singDOWN" x="0" y="0" fps="22" loop="false"/>
+	<anim name="deathLoop" anim="cfd_kapi_singDOWN" x="0" y="0" fps="22" loop="true"/>
+	<anim name="deathConfirm" anim="cfd_kapi_singDOWN" x="0" y="0" fps="22" loop="false"/>
+</character>

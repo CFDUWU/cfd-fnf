@@ -1,0 +1,183 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "cfd_impostor_pink_idle",
+   "fps": 15,
+   "loop": true,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "cfd_impostor_pink_singRIGHT",
+   "fps": 12,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "cfd_impostor_pink_singLEFT",
+   "fps": 12,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "cfd_impostor_pink_singUP",
+   "fps": 13,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "cfd_impostor_pink_singDOWN",
+   "fps": 13,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "cfd_impostor_pink_singRIGHT",
+   "fps": 12,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "cfd_impostor_pink_singLEFT",
+   "fps": 12,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "cfd_impostor_pink_singUP",
+   "fps": 13,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "cfd_impostor_pink_singDOWN",
+   "fps": 13,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "hey",
+   "name": "cfd_impostor_pink_idle",
+   "fps": 15,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "scared",
+   "name": "cfd_impostor_pink_idle",
+   "fps": 15,
+   "loop": true,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "hurt",
+   "name": "cfd_impostor_pink_idle",
+   "fps": 15,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "hit",
+   "name": "cfd_impostor_pink_idle",
+   "fps": 15,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "firstDeath",
+   "name": "cfd_impostor_pink_singDOWN",
+   "fps": 13,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "deathLoop",
+   "name": "cfd_impostor_pink_singDOWN",
+   "fps": 13,
+   "loop": true,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  },
+  {
+   "anim": "deathConfirm",
+   "name": "cfd_impostor_pink_singDOWN",
+   "fps": 13,
+   "loop": false,
+   "offsets": [
+    22.5,
+    -350.0
+   ]
+  }
+ ],
+ "image": "characters/cfd_impostor_pink",
+ "position": [
+  0,
+  0
+ ],
+ "healthicon": "cfd_impostor_pink",
+ "flip_x": false,
+ "healthbar_colors": [
+  49,
+  176,
+  209
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "sing_duration": 4,
+ "scale": 1,
+ "no_antialiasing": false
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE codename-engine-character>
+<character x="-198.50" y="345.00" sprite="cfd_impostor_grey" flipX="false" isPlayer="true" icon="cfd_impostor_grey" color="#31B0D1">
+	<anim name="idle" anim="cfd_impostor_grey_idle" x="0" y="0" fps="8" loop="true"/>
+	<anim name="singLEFT" anim="cfd_impostor_grey_singRIGHT" x="63.09" y="-12.01" fps="2" loop="false"/>
+	<anim name="singRIGHT" anim="cfd_impostor_grey_singLEFT" x="-38.05" y="7.4" fps="2" loop="false"/>
+	<anim name="singUP" anim="cfd_impostor_grey_singUP" x="-17.68" y="-41.73" fps="2" loop="false"/>
+	<anim name="singDOWN" anim="cfd_impostor_grey_singDOWN" x="6.52" y="7.42" fps="2" loop="false"/>
+	<anim name="singLEFTmiss" anim="cfd_impostor_grey_singRIGHT" x="58.48" y="-12.98" fps="2" loop="false"/>
+	<anim name="singRIGHTmiss" anim="cfd_impostor_grey_singLEFT" x="-33.41" y="12.03" fps="2" loop="false"/>
+	<anim name="singUPmiss" anim="cfd_impostor_grey_singUP" x="-16.69" y="-38.94" fps="2" loop="false"/>
+	<anim name="singDOWNmiss" anim="cfd_impostor_grey_singDOWN" x="4.69" y="2.76" fps="2" loop="false"/>
+	<anim name="hey" anim="cfd_impostor_grey_idle" x="0" y="0" fps="8" loop="false"/>
+	<anim name="scared" anim="cfd_impostor_grey_idle" x="0" y="0" fps="8" loop="true"/>
+	<anim name="hurt" anim="cfd_impostor_grey_idle" x="0" y="0" fps="8" loop="false"/>
+	<anim name="hit" anim="cfd_impostor_grey_idle" x="0" y="0" fps="8" loop="false"/>
+	<anim name="firstDeath" anim="cfd_impostor_grey_singDOWN" x="0" y="0" fps="2" loop="false"/>
+	<anim name="deathLoop" anim="cfd_impostor_grey_singDOWN" x="0" y="0" fps="2" loop="true"/>
+	<anim name="deathConfirm" anim="cfd_impostor_grey_singDOWN" x="0" y="0" fps="2" loop="false"/>
+</character>

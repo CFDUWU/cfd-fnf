@@ -1,0 +1,183 @@
+{
+ "animations": [
+  {
+   "anim": "idle",
+   "name": "cfd_kapi_idle",
+   "fps": 18,
+   "loop": true,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "singLEFT",
+   "name": "cfd_kapi_singRIGHT",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "singRIGHT",
+   "name": "cfd_kapi_singLEFT",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "singUP",
+   "name": "cfd_kapi_singUP",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "singDOWN",
+   "name": "cfd_kapi_singDOWN",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "singLEFTmiss",
+   "name": "cfd_kapi_singRIGHT",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "singRIGHTmiss",
+   "name": "cfd_kapi_singLEFT",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "singUPmiss",
+   "name": "cfd_kapi_singUP",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "singDOWNmiss",
+   "name": "cfd_kapi_singDOWN",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "hey",
+   "name": "cfd_kapi_idle",
+   "fps": 18,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "scared",
+   "name": "cfd_kapi_idle",
+   "fps": 18,
+   "loop": true,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "hurt",
+   "name": "cfd_kapi_idle",
+   "fps": 18,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "hit",
+   "name": "cfd_kapi_idle",
+   "fps": 18,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "firstDeath",
+   "name": "cfd_kapi_singDOWN",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "deathLoop",
+   "name": "cfd_kapi_singDOWN",
+   "fps": 22,
+   "loop": true,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  },
+  {
+   "anim": "deathConfirm",
+   "name": "cfd_kapi_singDOWN",
+   "fps": 22,
+   "loop": false,
+   "offsets": [
+    -1.0,
+    -352.0
+   ]
+  }
+ ],
+ "image": "characters/cfd_kapi",
+ "position": [
+  0,
+  0
+ ],
+ "healthicon": "cfd_kapi",
+ "flip_x": false,
+ "healthbar_colors": [
+  49,
+  176,
+  209
+ ],
+ "camera_position": [
+  0,
+  0
+ ],
+ "sing_duration": 4,
+ "scale": 1,
+ "no_antialiasing": false
+}

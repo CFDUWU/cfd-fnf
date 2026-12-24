@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="cfd_impostor_white.png">
+	<SubTexture name="cfd_impostor_white_idle0000" x="2" y="420" width="303" height="395" frameX="-100" frameY="-13" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_idle0001" x="2" y="1201" width="299" height="376" frameX="-105" frameY="-33" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_idle0002" x="500" y="1579" width="303" height="372" frameX="-101" frameY="-32" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_idle0003" x="1731" y="817" width="305" height="379" frameX="-94" frameY="-21" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_idle0004" x="482" y="817" width="305" height="381" frameX="-92" frameY="-19" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singLEFT0000" x="1323" y="1579" width="497" height="369" frameX="-96" frameY="-24" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singLEFT0001" x="303" y="1201" width="474" height="375" frameX="-100" frameY="-18" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singLEFT0002" x="789" y="817" width="471" height="381" frameX="-102" frameY="-12" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singLEFT0003" x="1262" y="817" width="467" height="380" frameX="-103" frameY="-13" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singRIGHT0000" x="307" y="420" width="483" height="395" frameX="-19" frameY="-17" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singRIGHT0001" x="2" y="817" width="478" height="382" frameX="-3" frameY="-30" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singRIGHT0002" x="1272" y="420" width="475" height="387" frameX="0" frameY="-25" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singRIGHT0003" x="792" y="420" width="478" height="389" frameX="0" frameY="-23" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singUP0000" x="1507" y="2" width="483" height="407" frameX="-49" frameY="-9" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singUP0001" x="504" y="2" width="499" height="413" frameX="-36" frameY="-3" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singUP0002" x="2" y="2" width="500" height="416" frameX="-36" frameY="0" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singUP0003" x="1005" y="2" width="500" height="412" frameX="-36" frameY="-4" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singDOWN0000" x="805" y="1579" width="516" height="372" frameX="-6" frameY="-25" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singDOWN0001" x="779" y="1201" width="499" height="374" frameX="-17" frameY="-28" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singDOWN0002" x="1280" y="1201" width="495" height="374" frameX="-23" frameY="-27" frameWidth="594" frameHeight="416"/>
+	<SubTexture name="cfd_impostor_white_singDOWN0003" x="2" y="1579" width="496" height="373" frameX="-23" frameY="-26" frameWidth="594" frameHeight="416"/>
+</TextureAtlas>
