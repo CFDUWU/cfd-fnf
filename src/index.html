@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>CFD-FNF Лаунчер</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wallpaper"></div>
+<header id="titlebar">
+  <div class="brand"><span class="logo">♪</span><b>CFD-FNF</b> <span class="muted">Лаунчер</span></div>
+  <div class="nav-btns"><button id="back" class="icon-btn">‹</button><button id="fwd" class="icon-btn">›</button></div>
+  <div id="crumbs"></div>
+  <div class="spacer"></div>
+  <div class="coins" title="1 коин = 2500 очков">¢ <b id="coins">0</b></div>
+  <div class="status"><i class="dot"></i>Нет запущенных игр</div>
+  <div class="wc">
+    <button data-w="min">–</button><button data-w="max">▢</button><button data-w="close" class="x">✕</button>
+  </div>
+</header>
+<div id="layout">
+  <nav id="sidebar"></nav>
+  <main id="view"></main>
+</div>
+<div id="modal-root"></div>
+<div id="dialog-root"></div>
+<script src="api.js"></script>
+<script src="ui.js"></script>
+<script src="app.js"></script>
+<script src="editor.js"></script>
+<script src="lobby.js"></script>
+<script src="shop.js"></script>
+<script src="sprites.js"></script>
+<script src="settings.js"></script>
+<script src="calibrator.js"></script>
+</body>
+</html>
