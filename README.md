@@ -15,3 +15,7 @@ fnf-лаунчер со скинами, мультиплеером, opponent-mod
 
 **Настройки:**
 <img width="1920" height="1032" alt="изображение" src="https://github.com/user-attachments/assets/5d4d931f-a450-459b-bd8c-a50d97a9e641" />
+
+**Скин Kapi (геймплей):**
+<img width="1282" height="752" alt="изображение" src="https://github.com/user-attachments/assets/6ed4d14a-3502-42c6-9b74-caadb68c9193" /> <img width="1282" height="752" alt="изображение" src="https://github.com/user-attachments/assets/f3ac477b-f549-4b51-9a5c-c5c27b179e20" />
+
